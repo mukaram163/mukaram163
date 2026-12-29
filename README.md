@@ -22,4 +22,4 @@ Permission-aware question answering over Google Drive PDFs with page-level citat
 Python · FastAPI · PostgreSQL · pgvector · PyTorch · sentence-transformers · Docker · Gemini · MCP
 
 ## Contact
-[LinkedIn]((https://www.linkedin.com/in/mukaram-ali-a05061279/)) · alimukaram163@gmail.com
+[LinkedIn](https://www.linkedin.com/in/mukaram-ali-a05061279/) · alimukaram163@gmail.com
