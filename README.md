@@ -13,10 +13,10 @@ Permission-aware question answering over Google Drive PDFs with page-level citat
 - Evaluation harness that found a chunk-size retrieval problem; page expansion raised coverage from 0.65 to 0.92 on 6 test questions (small sample, results and limits in the README)
 
 ## More projects
-- [Agentic Sales Assistant](https://github.com/mukaram163/agentic-sales-assistant): [one line from your README]
-- [AgriVision](https://github.com/mukaram163/AgriVision): [one line]
-- [B-ALL Immunophenotyping](https://github.com/mukaram163/B-ALL-Immunophenotyping-DeepLearning): [one line]
-- [AMR Comparative Analysis](https://github.com/mukaram163/AMR-Comparative-Analysis): [one line]
+- [Agentic Sales Assistant](https://github.com/mukaram163/agentic-sales-assistant)
+- [AgriVision](https://github.com/mukaram163/AgriVision)
+- [B-ALL Immunophenotyping](https://github.com/mukaram163/B-ALL-Immunophenotyping-DeepLearning)
+- [AMR Comparative Analysis](https://github.com/mukaram163/AMR-Comparative-Analysis)
 
 ## Tech
 Python · FastAPI · PostgreSQL · pgvector · PyTorch · sentence-transformers · Docker · Gemini · MCP
